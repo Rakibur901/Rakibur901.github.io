@@ -36,3 +36,22 @@ filterBtns.forEach((btn) => {
     });
   });
 });
+
+// Auto-sync live extension version from GitHub manifest.json
+(async function syncDeduperVersion() {
+  const badge = document.getElementById("deduperVersion");
+  if (!badge) return;
+  try {
+    const res = await fetch(
+      "https://raw.githubusercontent.com/Rakibur901/google-photos-deduper/main/manifest.json",
+      { cache: "no-cache" }
+    );
+    if (!res.ok) return;
+    const manifest = await res.json();
+    if (manifest && manifest.version) {
+      badge.textContent = `v${manifest.version}`;
+    }
+  } catch {
+    // Keep fallback version badge if offline
+  }
+})();
