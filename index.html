@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rakibur Rahman — AI/ML & Autonomous Systems Researcher</title>
-  <meta name="description" content="Portfolio of Rakibur Rahman — B.Sc. CSE undergraduate at BRAC University researching safety-critical autonomous vehicle navigation and building AI/ML systems." />
+  <meta name="description" content="Portfolio of Rakibur Rahman — B.Sc. CSE undergraduate at BRAC University researching safety-critical autonomous vehicle navigation and building AI/ML & Computer Vision systems." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -47,7 +47,7 @@
       </h1>
       <p class="hero-sub">
         I'm <strong>Rakibur Rahman</strong>, a third-year Computer Science &amp; Engineering undergraduate at
-        <strong>BRAC University</strong> focused on Artificial Intelligence, Machine Learning, and
+        <strong>BRAC University</strong> focused on Artificial Intelligence, Computer Vision, Machine Learning, and
         safety-critical autonomous vehicle navigation in dense environments.
       </p>
       <div class="hero-actions">
@@ -63,7 +63,7 @@
         </div>
         <div>
           <span class="meta-label">Focus</span>
-          <span class="meta-value">AI/ML &amp; Autonomous Systems</span>
+          <span class="meta-value">AI/ML, CV &amp; Autonomous Systems</span>
         </div>
         <div>
           <span class="meta-label">Graduation</span>
@@ -110,13 +110,30 @@
         <h2>Featured Projects</h2>
         <div class="filter-bar" role="tablist" aria-label="Project filters">
           <button class="filter-btn active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="ml">AI / ML</button>
+          <button class="filter-btn" data-filter="ml">AI / ML &amp; CV</button>
           <button class="filter-btn" data-filter="systems">Systems &amp; Web</button>
           <button class="filter-btn" data-filter="graphics">3D &amp; Graphics</button>
         </div>
       </div>
 
       <div class="projects-grid">
+        <!-- Google Photos Deduper -->
+        <article class="project-card" data-category="ml systems">
+          <div class="project-top">
+            <span class="project-tag">Computer Vision · Security</span>
+            <a href="https://github.com/Rakibur901/google-photos-deduper" target="_blank" rel="noopener" class="project-link">GitHub ↗</a>
+          </div>
+          <h3>Google Photos Visual Deduper</h3>
+          <p>
+            Cross-browser (Chrome, Edge, Brave, Firefox, Safari) MV3 WebExtension detecting 95–100% visually matching photos
+            using 2D-DCT pHash, dHash, aHash, 3×3 micro-shift alignment, and multi-block SSIM. Scales to 15,000+ photos in
+            ~100–300 ms via 4-band Multi-Index Hashing &amp; Union-Find clustering, with AES-256-GCM encrypted IndexedDB and 20/20 passing tests.
+          </p>
+          <div class="tech-list">
+            <span>JavaScript</span><span>pHash / dHash</span><span>SSIM</span><span>Multi-Index Hashing</span><span>AES-256-GCM</span><span>WebExtension MV3</span>
+          </div>
+        </article>
+
         <!-- FitLife -->
         <article class="project-card" data-category="ml">
           <div class="project-top">
@@ -197,19 +214,19 @@
         <div class="skill-group">
           <h3>Languages</h3>
           <div class="tech-list">
-            <span>Python</span><span>Java</span><span>C</span><span>SQL</span><span>TypeScript</span>
+            <span>Python</span><span>Java</span><span>JavaScript</span><span>C</span><span>SQL</span><span>TypeScript</span>
           </div>
         </div>
         <div class="skill-group">
-          <h3>AI / ML &amp; Data</h3>
+          <h3>AI / ML &amp; Computer Vision</h3>
           <div class="tech-list">
-            <span>scikit-learn</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span><span>Supervised Learning</span><span>K-Means</span><span>PCA</span>
+            <span>scikit-learn</span><span>NumPy</span><span>Pandas</span><span>pHash / dHash</span><span>SSIM</span><span>Multi-Index Hashing</span><span>K-Means</span><span>PCA</span>
           </div>
         </div>
         <div class="skill-group">
-          <h3>Backend &amp; Web</h3>
+          <h3>Backend, Web &amp; Security</h3>
           <div class="tech-list">
-            <span>FastAPI</span><span>Pydantic</span><span>Spring Boot</span><span>PostgreSQL</span><span>MySQL</span><span>REST APIs</span><span>JWT</span><span>React</span>
+            <span>FastAPI</span><span>Spring Boot</span><span>PostgreSQL</span><span>MySQL</span><span>WebExtension MV3</span><span>AES-256-GCM</span><span>JWT</span><span>React</span>
           </div>
         </div>
         <div class="skill-group">
